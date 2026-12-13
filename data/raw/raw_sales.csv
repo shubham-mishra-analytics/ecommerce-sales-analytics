@@ -1,0 +1,513 @@
+order_id,order_date,customer_id,customer_name,city,product_id,product_name,category,quantity,unit_price,unit_cost,payment_method
+ORD-1001,2025-04-25,C002,Priya Verma,Delhi,P101,Wireless Mouse,Electronics,3,799,450,Credit Card
+ORD-1002,2025/11/29,C009,Arjun Nair,kochi,P101,Wireless Mouse,Electronics,5,799,450,Credit Card
+ORD-1003,2025-03-21,C003,Rohan Patel,AHMEDABAD,P107,Webcam HD,ELECTRONICS,3,2199,1200,Debit Card
+ORD-1004,2025-10-02,C010,Meera Das,  Kolkata  ,P105,Noise Cancelling Headphones,AUDIO,1,4999,2800,Cash on Delivery
+ORD-1005,2025-02-10,C002,Priya Verma,  Delhi  ,P101,Wireless Mouse,ELECTRONICS,2,799,450,Debit Card
+ORD-1006,2025/11/08,C006,Ananya Gupta,pune,P104,Laptop Stand,accessories,3,999,400,UPI
+ORD-1007,25-07-2025,C001,Aarav Sharma,MUMBAI,P104,Laptop Stand,  Accessories  ,1,999,400,Debit Card
+ORD-1008,27-10-2025,C003,Rohan Patel,  Ahmedabad  ,P104,Laptop Stand,accessories,5,999,400,Debit Card
+ORD-1009,2025-11-18,C002,Priya Verma,  Delhi  ,P101,Wireless Mouse,  Electronics  ,1,799,450,Credit Card
+ORD-1010,25-11-2025,C009,Arjun Nair,  Kochi  ,P101,Wireless Mouse,electronics,-1,799,450,Debit Card
+ORD-1011,20-03-2025,C002,Priya Verma,Delhi,P105,Noise Cancelling Headphones,Audio,5,4999,2800,Credit Card
+ORD-1012,2025-10-18,C005,Kabir Khan,  Hyderabad  ,P104,Laptop Stand,accessories,1,999,400,Credit Card
+ORD-1013,2025/04/19,C008,Neha Joshi,chennai,P103,USB-C Hub,ACCESSORIES,3,1299,650,Cash on Delivery
+ORD-1014,2025-04-26,C009,Arjun Nair,kochi,P108,Desk Mat,accessories,0,599,220,Credit Card
+ORD-1015,2025/05/23,C001,Aarav Sharma,mumbai,P106,Bluetooth Speaker,  Audio  ,1,1999,1050,Credit Card
+ORD-1016,2025/02/19,C008,Neha Joshi,  Chennai  ,P107,Webcam HD,Electronics,2,2199,1200,UPI
+ORD-1017,2025-02-25,C002,Priya Verma,  Delhi  ,P101,Wireless Mouse,  Electronics  ,4,799,450,Debit Card
+ORD-1018,2025/01/26,C002,Priya Verma,Delhi,P108,Desk Mat,accessories,5,599,220,UPI
+ORD-1019,2025-01-31,C008,Neha Joshi,  Chennai  ,P108,Desk Mat,  Accessories  ,2,599,220,Cash on Delivery
+ORD-1020,2025-06-01,C009,Arjun Nair,Kochi,P108,Desk Mat,  Accessories  ,2,599,220,Credit Card
+ORD-1021,2025-04-06,C009,Arjun Nair,kochi,P103,USB-C Hub,accessories,1,1299,650,UPI
+ORD-1022,2025-05-14,C001,Aarav Sharma,MUMBAI,P102,Mechanical Keyboard,ELECTRONICS,4,2499,1400,Debit Card
+ORD-1023,2025/02/07,C002,Priya Verma,DELHI,P101,Wireless Mouse,Electronics,4,799,450,UPI
+ORD-1024,2025/10/06,C006,Ananya Gupta,Pune,P105,Noise Cancelling Headphones,Audio,2,4999,2800,Cash on Delivery
+ORD-1025,2025-10-11,C003,Rohan Patel,ahmedabad,P105,Noise Cancelling Headphones,AUDIO,1,4999,2800,UPI
+ORD-1026,2025-05-22,C005,Kabir Khan,,P101,Wireless Mouse,ELECTRONICS,1,799,450,Cash on Delivery
+ORD-1027,2025-02-27,C008,Neha Joshi,chennai,P107,Webcam HD,electronics,5,2199,1200,UPI
+ORD-1028,2025-07-03,C001,Aarav Sharma,Mumbai,P105,Noise Cancelling Headphones,  Audio  ,3,4999,2800,UPI
+ORD-1029,2025-07-31,C003,Rohan Patel,AHMEDABAD,P104,Laptop Stand,accessories,2,999,400,Credit Card
+ORD-1030,2025-04-24,C002,Priya Verma,  Delhi  ,P107,Webcam HD,electronics,1,2199,1200,Cash on Delivery
+ORD-1031,05-02-2025,C004,Sneha Iyer,  Bengaluru  ,P107,Webcam HD,ELECTRONICS,3,2199,1200,Debit Card
+ORD-1032,2025-01-20,C002,Priya Verma,DELHI,P105,Noise Cancelling Headphones,Audio,2,4999,2800,Debit Card
+ORD-1033,29-12-2025,C010,Meera Das,,P104,Laptop Stand,accessories,3,999,400,UPI
+ORD-1034,2025-12-06,C002,Priya Verma,DELHI,P106,Bluetooth Speaker,AUDIO,5,1999,1050,Debit Card
+ORD-1035,07-12-2025,C005,Kabir Khan,hyderabad,P103,USB-C Hub,Accessories,2,1299,650,Cash on Delivery
+ORD-1036,27-08-2025,C004,Sneha Iyer,bengaluru,P107,Webcam HD,electronics,5,2199,1200,Debit Card
+ORD-1037,11-12-2025,C005,Kabir Khan,hyderabad,P106,Bluetooth Speaker,  Audio  ,1,1999,1050,Credit Card
+ORD-1038,23-12-2025,C002,Priya Verma,delhi,P108,Desk Mat,Accessories,4,599,220,Credit Card
+ORD-1039,2025/01/26,C004,Sneha Iyer,Bengaluru,P103,USB-C Hub,ACCESSORIES,5,1299,650,Cash on Delivery
+ORD-1040,2025/03/23,C008,Neha Joshi,  Chennai  ,P107,Webcam HD,ELECTRONICS,5,2199,1200,Cash on Delivery
+ORD-1041,2025-08-14,C009,Arjun Nair,kochi,P108,Desk Mat,Accessories,2,599,220,Debit Card
+ORD-1042,02-02-2025,C004,Sneha Iyer,  Bengaluru  ,P107,Webcam HD,  Electronics  ,2,2199,1200,Credit Card
+ORD-1043,2025-09-02,C010,Meera Das,KOLKATA,P101,Wireless Mouse,  Electronics  ,5,799,450,Cash on Delivery
+ORD-1044,20-05-2025,C009,Arjun Nair,  Kochi  ,P104,Laptop Stand,  Accessories  ,4,999,400,Credit Card
+ORD-1045,2025/07/21,C008,Neha Joshi,Chennai,P103,USB-C Hub,  Accessories  ,5,1299,650,UPI
+ORD-1046,21-08-2025,C005,Kabir Khan,  Hyderabad  ,P107,Webcam HD,  Electronics  ,3,2199,1200,Credit Card
+ORD-1047,2025-06-29,C002,Priya Verma,Delhi,P108,Desk Mat,accessories,1,599,220,UPI
+ORD-1048,2025/08/31,C010,Meera Das,kolkata,P103,USB-C Hub,ACCESSORIES,2,1299,650,Credit Card
+ORD-1049,2025/02/25,C010,Meera Das,,P102,Mechanical Keyboard,  Electronics  ,2,2499,1400,Debit Card
+ORD-1050,2025/02/22,C004,Sneha Iyer,Bengaluru,P102,Mechanical Keyboard,Electronics,5,2499,1400,Credit Card
+ORD-1051,07-01-2025,C007,Vikram Singh,Jaipur,P106,Bluetooth Speaker,  Audio  ,1,1999,1050,Debit Card
+ORD-1052,2025/11/12,C007,Vikram Singh,  Jaipur  ,P103,USB-C Hub,ACCESSORIES,5,1299,650,Debit Card
+ORD-1053,05-05-2025,C004,Sneha Iyer,  Bengaluru  ,P102,Mechanical Keyboard,ELECTRONICS,3,2499,1400,Cash on Delivery
+ORD-1054,2025/05/24,C004,Sneha Iyer,BENGALURU,P106,Bluetooth Speaker,audio,3,1999,1050,Debit Card
+ORD-1055,20-12-2025,C007,Vikram Singh,  Jaipur  ,P108,Desk Mat,accessories,-1,599,220,Credit Card
+ORD-1056,2025/08/31,C004,Sneha Iyer,  Bengaluru  ,P105,Noise Cancelling Headphones,AUDIO,5,4999,2800,Debit Card
+ORD-1057,2025/03/03,C005,Kabir Khan,Hyderabad,P105,Noise Cancelling Headphones,audio,3,4999,2800,Credit Card
+ORD-1058,2025-02-21,C008,Neha Joshi,CHENNAI,P105,Noise Cancelling Headphones,AUDIO,0,4999,2800,Debit Card
+ORD-1059,2025-02-22,C001,Aarav Sharma,  Mumbai  ,P105,Noise Cancelling Headphones,Audio,2,4999,2800,Cash on Delivery
+ORD-1060,2025-09-09,C008,Neha Joshi,Chennai,P102,Mechanical Keyboard,ELECTRONICS,1,2499,1400,Cash on Delivery
+ORD-1061,2025/11/07,C004,Sneha Iyer,bengaluru,P102,Mechanical Keyboard,  Electronics  ,5,2499,1400,Cash on Delivery
+ORD-1062,2025/11/09,C010,Meera Das,kolkata,P107,Webcam HD,Electronics,3,2199,1200,UPI
+ORD-1063,29-07-2025,C003,Rohan Patel,  Ahmedabad  ,P102,Mechanical Keyboard,ELECTRONICS,2,2499,1400,UPI
+ORD-1064,2025/11/17,C008,Neha Joshi,chennai,P102,Mechanical Keyboard,electronics,2,2499,1400,Debit Card
+ORD-1065,2025/06/07,C003,Rohan Patel,AHMEDABAD,P102,Mechanical Keyboard,ELECTRONICS,1,2499,1400,Credit Card
+ORD-1066,2025-11-03,C005,Kabir Khan,HYDERABAD,P108,Desk Mat,Accessories,0,599,220,UPI
+ORD-1067,2025/09/23,C005,Kabir Khan,HYDERABAD,P101,Wireless Mouse,  Electronics  ,2,799,450,Cash on Delivery
+ORD-1068,2025/06/14,C008,Neha Joshi,chennai,P106,Bluetooth Speaker,AUDIO,4,1999,1050,Debit Card
+ORD-1069,11-06-2025,C007,Vikram Singh,  Jaipur  ,P101,Wireless Mouse,Electronics,4,799,450,UPI
+ORD-1070,2025/04/07,C009,Arjun Nair,  Kochi  ,P108,Desk Mat,accessories,4,599,220,UPI
+ORD-1071,2025-03-04,C003,Rohan Patel,ahmedabad,P105,Noise Cancelling Headphones,Audio,4,4999,2800,Cash on Delivery
+ORD-1072,2025/03/02,C002,Priya Verma,  Delhi  ,P104,Laptop Stand,ACCESSORIES,1,999,400,Cash on Delivery
+ORD-1073,2025-10-10,C008,Neha Joshi,chennai,P108,Desk Mat,  Accessories  ,2,599,220,Cash on Delivery
+ORD-1074,2025/06/02,C009,Arjun Nair,  Kochi  ,P105,Noise Cancelling Headphones,  Audio  ,1,4999,2800,Debit Card
+ORD-1075,2025/04/07,C009,Arjun Nair,  Kochi  ,P107,Webcam HD,Electronics,4,2199,1200,Debit Card
+ORD-1076,2025-09-11,C008,Neha Joshi,CHENNAI,P107,Webcam HD,  Electronics  ,4,2199,1200,Credit Card
+ORD-1077,2025-12-02,C008,Neha Joshi,CHENNAI,P101,Wireless Mouse,Electronics,2,799,450,Cash on Delivery
+ORD-1078,2025-10-05,C009,Arjun Nair,kochi,P107,Webcam HD,electronics,3,2199,1200,Cash on Delivery
+ORD-1079,2025/03/27,C007,Vikram Singh,Jaipur,P102,Mechanical Keyboard,ELECTRONICS,1,2499,1400,Cash on Delivery
+ORD-1080,2025/10/17,C007,Vikram Singh,jaipur,P103,USB-C Hub,  Accessories  ,2,1299,650,Cash on Delivery
+ORD-1081,29-04-2025,C004,Sneha Iyer,  Bengaluru  ,P108,Desk Mat,ACCESSORIES,-1,599,220,Credit Card
+ORD-1082,28-10-2025,C003,Rohan Patel,  Ahmedabad  ,P102,Mechanical Keyboard,ELECTRONICS,4,2499,1400,Debit Card
+ORD-1083,2025/07/15,C007,Vikram Singh,JAIPUR,P108,Desk Mat,  Accessories  ,1,599,220,Credit Card
+ORD-1084,2025-05-27,C010,Meera Das,KOLKATA,P101,Wireless Mouse,ELECTRONICS,5,799,450,Cash on Delivery
+ORD-1085,2025-08-14,C003,Rohan Patel,ahmedabad,P102,Mechanical Keyboard,  Electronics  ,1,2499,1400,Debit Card
+ORD-1086,26-03-2025,C003,Rohan Patel,  Ahmedabad  ,P106,Bluetooth Speaker,AUDIO,5,1999,1050,Debit Card
+ORD-1087,2025/12/13,C008,Neha Joshi,  Chennai  ,P102,Mechanical Keyboard,ELECTRONICS,2,2499,1400,Credit Card
+ORD-1088,21-08-2025,C007,Vikram Singh,JAIPUR,P101,Wireless Mouse,ELECTRONICS,3,799,450,UPI
+ORD-1089,2025-11-09,C004,Sneha Iyer,  Bengaluru  ,P108,Desk Mat,  Accessories  ,1,599,220,Debit Card
+ORD-1090,2025-03-01,C001,Aarav Sharma,mumbai,P101,Wireless Mouse,  Electronics  ,3,799,450,Cash on Delivery
+ORD-1091,12-11-2025,C003,Rohan Patel,AHMEDABAD,P107,Webcam HD,  Electronics  ,1,2199,1200,Cash on Delivery
+ORD-1092,2025/10/06,C004,Sneha Iyer,  Bengaluru  ,P106,Bluetooth Speaker,  Audio  ,1,1999,1050,Debit Card
+ORD-1093,2025-05-05,C004,Sneha Iyer,bengaluru,P101,Wireless Mouse,electronics,1,799,450,Debit Card
+ORD-1094,2025-05-22,C004,Sneha Iyer,BENGALURU,P106,Bluetooth Speaker,Audio,2,1999,1050,UPI
+ORD-1095,2025-01-09,C006,Ananya Gupta,pune,P104,Laptop Stand,Accessories,5,999,400,Debit Card
+ORD-1096,2025-11-11,C006,Ananya Gupta,PUNE,P102,Mechanical Keyboard,Electronics,4,2499,1400,Credit Card
+ORD-1097,31-12-2025,C007,Vikram Singh,Jaipur,P107,Webcam HD,electronics,1,2199,1200,Cash on Delivery
+ORD-1098,2025/08/21,C010,Meera Das,Kolkata,P106,Bluetooth Speaker,audio,4,1999,1050,Debit Card
+ORD-1099,24-07-2025,C004,Sneha Iyer,BENGALURU,P107,Webcam HD,ELECTRONICS,3,2199,1200,Cash on Delivery
+ORD-1100,17-02-2025,C008,Neha Joshi,CHENNAI,P102,Mechanical Keyboard,ELECTRONICS,1,2499,1400,UPI
+ORD-1101,2025/05/28,C007,Vikram Singh,Jaipur,P106,Bluetooth Speaker,  Audio  ,4,1999,1050,UPI
+ORD-1102,28-02-2025,C002,Priya Verma,  Delhi  ,P106,Bluetooth Speaker,Audio,5,1999,1050,Debit Card
+ORD-1103,26-12-2025,C005,,HYDERABAD,P101,Wireless Mouse,  Electronics  ,2,799,450,Debit Card
+ORD-1104,12-07-2025,C001,Aarav Sharma,mumbai,P102,Mechanical Keyboard,Electronics,5,2499,1400,Credit Card
+ORD-1105,2025-12-12,C003,Rohan Patel,  Ahmedabad  ,P103,USB-C Hub,ACCESSORIES,5,1299,650,UPI
+ORD-1106,26-02-2025,C009,Arjun Nair,  Kochi  ,P102,Mechanical Keyboard,electronics,3,2499,1400,Cash on Delivery
+ORD-1107,2025-06-04,C010,Meera Das,KOLKATA,P101,Wireless Mouse,  Electronics  ,1,799,450,Credit Card
+ORD-1108,2025/09/14,C003,Rohan Patel,AHMEDABAD,P103,USB-C Hub,Accessories,4,1299,650,Credit Card
+ORD-1109,21-10-2025,C008,Neha Joshi,  Chennai  ,P102,Mechanical Keyboard,ELECTRONICS,3,2499,1400,Cash on Delivery
+ORD-1110,2025-08-12,C010,Meera Das,  Kolkata  ,P108,Desk Mat,ACCESSORIES,3,599,220,UPI
+ORD-1111,2025/09/19,C004,Sneha Iyer,bengaluru,P106,Bluetooth Speaker,audio,2,1999,1050,UPI
+ORD-1112,2025-11-05,C003,Rohan Patel,Ahmedabad,P105,Noise Cancelling Headphones,  Audio  ,2,4999,2800,Credit Card
+ORD-1113,18-11-2025,C010,Meera Das,Kolkata,P108,Desk Mat,ACCESSORIES,5,599,220,Debit Card
+ORD-1114,2025-08-20,C006,Ananya Gupta,PUNE,P102,Mechanical Keyboard,Electronics,3,2499,1400,Cash on Delivery
+ORD-1115,2025/08/19,C009,Arjun Nair,KOCHI,P107,Webcam HD,Electronics,4,2199,1200,UPI
+ORD-1116,2025-01-21,C006,Ananya Gupta,  Pune  ,P102,Mechanical Keyboard,ELECTRONICS,5,2499,1400,Credit Card
+ORD-1117,2025/12/14,C005,Kabir Khan,HYDERABAD,P107,Webcam HD,  Electronics  ,4,2199,1200,Debit Card
+ORD-1118,2025/10/26,C010,Meera Das,KOLKATA,P103,USB-C Hub,  Accessories  ,3,1299,650,UPI
+ORD-1119,26-11-2025,C002,Priya Verma,Delhi,P105,Noise Cancelling Headphones,AUDIO,5,4999,2800,Cash on Delivery
+ORD-1119,26-11-2025,C002,Priya Verma,Delhi,P105,Noise Cancelling Headphones,AUDIO,5,4999,2800,Cash on Delivery
+ORD-1120,2025-09-06,C005,Kabir Khan,hyderabad,P103,USB-C Hub,Accessories,2,1299,650,Debit Card
+ORD-1121,02-11-2025,C009,Arjun Nair,kochi,P101,Wireless Mouse,electronics,3,799,450,Credit Card
+ORD-1122,2025/08/16,C001,Aarav Sharma,  Mumbai  ,P107,Webcam HD,  Electronics  ,3,2199,1200,Credit Card
+ORD-1123,25-08-2025,C004,Sneha Iyer,  Bengaluru  ,P106,Bluetooth Speaker,audio,5,1999,1050,Cash on Delivery
+ORD-1124,2025/12/31,C001,Aarav Sharma,MUMBAI,P108,Desk Mat,  Accessories  ,3,599,220,UPI
+ORD-1125,19-08-2025,C003,Rohan Patel,  Ahmedabad  ,P107,Webcam HD,electronics,1,2199,1200,Credit Card
+ORD-1126,2025-06-13,C002,Priya Verma,DELHI,P106,Bluetooth Speaker,AUDIO,2,1999,1050,UPI
+ORD-1127,2025-11-12,C008,Neha Joshi,Chennai,P103,USB-C Hub,  Accessories  ,4,1299,650,Cash on Delivery
+ORD-1128,2025-01-25,C005,Kabir Khan,  Hyderabad  ,P104,Laptop Stand,  Accessories  ,3,999,400,UPI
+ORD-1129,2025-08-08,C001,Aarav Sharma,mumbai,P104,Laptop Stand,Accessories,2,999,400,Debit Card
+ORD-1130,19-07-2025,C006,Ananya Gupta,  Pune  ,P102,Mechanical Keyboard,Electronics,5,2499,1400,UPI
+ORD-1131,2025/10/25,C002,Priya Verma,delhi,P106,Bluetooth Speaker,audio,2,1999,1050,UPI
+ORD-1132,2025/02/02,C008,Neha Joshi,  Chennai  ,P108,Desk Mat,accessories,2,599,220,Credit Card
+ORD-1133,06-10-2025,C006,Ananya Gupta,pune,P105,Noise Cancelling Headphones,Audio,5,4999,2800,Cash on Delivery
+ORD-1134,12-08-2025,C006,Ananya Gupta,  Pune  ,P105,Noise Cancelling Headphones,  Audio  ,1,4999,2800,Debit Card
+ORD-1135,10-02-2025,C009,Arjun Nair,kochi,P105,Noise Cancelling Headphones,Audio,1,4999,2800,Cash on Delivery
+ORD-1136,2025/03/27,C005,Kabir Khan,  Hyderabad  ,P105,Noise Cancelling Headphones,AUDIO,4,4999,2800,Cash on Delivery
+ORD-1137,2025/12/10,C007,Vikram Singh,jaipur,P105,Noise Cancelling Headphones,  Audio  ,1,4999,2800,UPI
+ORD-1138,2025/07/16,C002,Priya Verma,,P104,Laptop Stand,ACCESSORIES,3,999,400,Debit Card
+ORD-1139,23-07-2025,C002,Priya Verma,delhi,P103,USB-C Hub,  Accessories  ,0,1299,650,Debit Card
+ORD-1140,27-12-2025,C009,Arjun Nair,KOCHI,P102,Mechanical Keyboard,electronics,3,2499,1400,Debit Card
+ORD-1141,2025/02/14,C002,Priya Verma,DELHI,P108,Desk Mat,ACCESSORIES,2,599,220,Cash on Delivery
+ORD-1142,2025-03-04,C003,Rohan Patel,ahmedabad,P103,USB-C Hub,  Accessories  ,-1,1299,650,Credit Card
+ORD-1143,03-02-2025,C009,Arjun Nair,  Kochi  ,P103,USB-C Hub,Accessories,5,1299,650,UPI
+ORD-1144,2025/12/15,C006,Ananya Gupta,pune,P102,Mechanical Keyboard,Electronics,4,2499,1400,Cash on Delivery
+ORD-1145,24-03-2025,C009,Arjun Nair,kochi,P103,USB-C Hub,ACCESSORIES,3,1299,650,Credit Card
+ORD-1146,2025/03/06,C005,Kabir Khan,Hyderabad,P104,Laptop Stand,accessories,5,999,400,Debit Card
+ORD-1147,2025-01-15,C010,Meera Das,KOLKATA,P106,Bluetooth Speaker,  Audio  ,5,1999,1050,UPI
+ORD-1148,25-11-2025,C001,Aarav Sharma,  Mumbai  ,P108,Desk Mat,Accessories,5,599,220,Debit Card
+ORD-1149,2025/06/24,C007,Vikram Singh,JAIPUR,P108,Desk Mat,  Accessories  ,4,599,220,Credit Card
+ORD-1150,2025-08-27,C006,Ananya Gupta,pune,P102,Mechanical Keyboard,  Electronics  ,3,2499,1400,Credit Card
+ORD-1151,2025/10/23,C007,Vikram Singh,jaipur,P104,Laptop Stand,  Accessories  ,2,999,400,Debit Card
+ORD-1152,16-09-2025,C008,Neha Joshi,chennai,P101,Wireless Mouse,ELECTRONICS,1,799,450,Cash on Delivery
+ORD-1153,25-02-2025,C008,Neha Joshi,CHENNAI,P105,Noise Cancelling Headphones,AUDIO,5,4999,2800,UPI
+ORD-1154,07-02-2025,C001,Aarav Sharma,MUMBAI,P104,Laptop Stand,Accessories,3,999,400,Debit Card
+ORD-1155,13-10-2025,C002,Priya Verma,delhi,P107,Webcam HD,Electronics,3,2199,1200,Debit Card
+ORD-1156,2025/03/18,C003,Rohan Patel,ahmedabad,P106,Bluetooth Speaker,audio,4,1999,1050,Cash on Delivery
+ORD-1157,2025/09/17,C010,Meera Das,KOLKATA,P105,Noise Cancelling Headphones,Audio,-1,4999,2800,Debit Card
+ORD-1158,2025/05/16,C010,Meera Das,kolkata,P105,Noise Cancelling Headphones,audio,1,4999,2800,Cash on Delivery
+ORD-1159,2025/01/17,C010,Meera Das,Kolkata,P107,Webcam HD,  Electronics  ,2,2199,1200,Credit Card
+ORD-1160,2025/02/01,C004,Sneha Iyer,bengaluru,P107,Webcam HD,  Electronics  ,5,2199,1200,Cash on Delivery
+ORD-1161,07-10-2025,C006,Ananya Gupta,PUNE,P103,USB-C Hub,accessories,4,1299,650,Debit Card
+ORD-1162,2025-12-27,C005,Kabir Khan,  Hyderabad  ,P104,Laptop Stand,ACCESSORIES,3,999,400,Debit Card
+ORD-1163,16-03-2025,C010,Meera Das,Kolkata,P107,Webcam HD,ELECTRONICS,4,2199,1200,Debit Card
+ORD-1164,2025/10/15,C004,Sneha Iyer,Bengaluru,P104,Laptop Stand,accessories,5,999,400,Debit Card
+ORD-1165,21-02-2025,C009,Arjun Nair,  Kochi  ,P104,Laptop Stand,Accessories,2,999,400,UPI
+ORD-1166,2025-11-30,C003,Rohan Patel,AHMEDABAD,P107,Webcam HD,Electronics,4,2199,1200,Cash on Delivery
+ORD-1167,2025-04-01,C004,Sneha Iyer,  Bengaluru  ,P101,Wireless Mouse,ELECTRONICS,2,799,450,Cash on Delivery
+ORD-1168,21-06-2025,C001,Aarav Sharma,  Mumbai  ,P105,Noise Cancelling Headphones,  Audio  ,5,4999,2800,UPI
+ORD-1169,28-11-2025,C002,Priya Verma,Delhi,P106,Bluetooth Speaker,audio,2,1999,1050,Cash on Delivery
+ORD-1170,14-02-2025,C007,Vikram Singh,jaipur,P107,Webcam HD,electronics,5,2199,1200,Debit Card
+ORD-1170,14-02-2025,C007,Vikram Singh,jaipur,P107,Webcam HD,electronics,5,2199,1200,Debit Card
+ORD-1171,18-06-2025,C007,Vikram Singh,Jaipur,P104,Laptop Stand,accessories,4,999,400,Debit Card
+ORD-1172,2025/07/27,C002,Priya Verma,DELHI,P108,Desk Mat,ACCESSORIES,3,599,220,Credit Card
+ORD-1173,20-03-2025,C004,Sneha Iyer,BENGALURU,P104,Laptop Stand,  Accessories  ,2,999,400,Cash on Delivery
+ORD-1174,27-09-2025,C004,Sneha Iyer,BENGALURU,P104,Laptop Stand,Accessories,5,999,400,UPI
+ORD-1175,26-03-2025,C009,Arjun Nair,  Kochi  ,P104,Laptop Stand,  Accessories  ,5,999,400,Credit Card
+ORD-1176,2025/03/09,C009,Arjun Nair,Kochi,P108,Desk Mat,ACCESSORIES,1,599,220,Cash on Delivery
+ORD-1177,2025-10-24,C007,Vikram Singh,JAIPUR,P105,Noise Cancelling Headphones,Audio,1,4999,2800,Credit Card
+ORD-1178,2025-07-29,C002,Priya Verma,  Delhi  ,P108,Desk Mat,  Accessories  ,1,599,220,Debit Card
+ORD-1179,01-12-2025,C007,Vikram Singh,  Jaipur  ,P107,Webcam HD,electronics,1,2199,1200,Credit Card
+ORD-1180,30-09-2025,C001,Aarav Sharma,mumbai,P105,Noise Cancelling Headphones,audio,4,4999,2800,Cash on Delivery
+ORD-1181,2025-05-04,C002,Priya Verma,Delhi,P101,Wireless Mouse,Electronics,4,799,450,UPI
+ORD-1182,2025-10-04,C001,Aarav Sharma,Mumbai,P107,Webcam HD,electronics,4,2199,1200,Credit Card
+ORD-1183,02-05-2025,C010,Meera Das,kolkata,P106,Bluetooth Speaker,audio,5,1999,1050,Debit Card
+ORD-1184,2025/11/26,C007,Vikram Singh,JAIPUR,P108,Desk Mat,ACCESSORIES,1,599,220,Debit Card
+ORD-1185,2025/06/03,C009,Arjun Nair,  Kochi  ,P108,Desk Mat,  Accessories  ,2,599,220,Credit Card
+ORD-1186,15-04-2025,C003,Rohan Patel,  Ahmedabad  ,P107,Webcam HD,electronics,2,2199,1200,Debit Card
+ORD-1187,2025/10/28,C007,Vikram Singh,jaipur,P101,Wireless Mouse,ELECTRONICS,1,799,450,Credit Card
+ORD-1188,2025-09-03,C001,Aarav Sharma,mumbai,P104,Laptop Stand,ACCESSORIES,2,999,400,UPI
+ORD-1189,07-06-2025,C007,Vikram Singh,  Jaipur  ,P108,Desk Mat,  Accessories  ,5,599,220,Debit Card
+ORD-1190,2025-07-31,C006,Ananya Gupta,pune,P104,Laptop Stand,ACCESSORIES,-1,999,400,Debit Card
+ORD-1191,2025/09/13,C006,Ananya Gupta,PUNE,P104,Laptop Stand,  Accessories  ,4,999,400,Credit Card
+ORD-1192,2025/04/05,C006,Ananya Gupta,Pune,P103,USB-C Hub,Accessories,2,1299,650,Cash on Delivery
+ORD-1193,2025-11-19,C001,,mumbai,P101,Wireless Mouse,ELECTRONICS,4,799,450,Credit Card
+ORD-1194,2025/01/04,C010,,Kolkata,P108,Desk Mat,ACCESSORIES,4,599,220,UPI
+ORD-1194,2025/01/04,C010,,Kolkata,P108,Desk Mat,ACCESSORIES,4,599,220,UPI
+ORD-1195,2025-09-26,C007,Vikram Singh,JAIPUR,P103,USB-C Hub,  Accessories  ,1,1299,650,UPI
+ORD-1196,2025-12-23,C007,Vikram Singh,Jaipur,P108,Desk Mat,Accessories,5,599,220,Credit Card
+ORD-1197,2025/01/29,C007,Vikram Singh,,P107,Webcam HD,  Electronics  ,5,2199,1200,Cash on Delivery
+ORD-1198,2025-04-28,C006,Ananya Gupta,  Pune  ,P102,Mechanical Keyboard,ELECTRONICS,5,2499,1400,UPI
+ORD-1199,2025-01-09,C010,Meera Das,  Kolkata  ,P101,Wireless Mouse,electronics,2,799,450,Debit Card
+ORD-1200,2025/12/19,C007,Vikram Singh,JAIPUR,P106,Bluetooth Speaker,Audio,4,1999,1050,Credit Card
+ORD-1201,21-11-2025,C010,Meera Das,  Kolkata  ,P107,Webcam HD,  Electronics  ,3,2199,1200,UPI
+ORD-1202,2025/05/07,C010,Meera Das,KOLKATA,P107,Webcam HD,electronics,1,2199,1200,Debit Card
+ORD-1203,03-01-2025,C006,Ananya Gupta,PUNE,P106,Bluetooth Speaker,  Audio  ,1,1999,1050,UPI
+ORD-1204,15-02-2025,C009,Arjun Nair,KOCHI,P107,Webcam HD,  Electronics  ,-1,2199,1200,UPI
+ORD-1205,17-12-2025,C009,Arjun Nair,KOCHI,P104,Laptop Stand,Accessories,5,999,400,Credit Card
+ORD-1206,09-02-2025,C005,Kabir Khan,hyderabad,P107,Webcam HD,electronics,3,2199,1200,Cash on Delivery
+ORD-1207,2025/06/20,C003,Rohan Patel,AHMEDABAD,P105,Noise Cancelling Headphones,audio,1,4999,2800,Cash on Delivery
+ORD-1208,01-04-2025,C010,Meera Das,KOLKATA,P104,Laptop Stand,accessories,4,999,400,Debit Card
+ORD-1209,2025-10-16,C005,Kabir Khan,hyderabad,P107,Webcam HD,  Electronics  ,3,2199,1200,UPI
+ORD-1210,2025/07/29,C004,Sneha Iyer,BENGALURU,P108,Desk Mat,  Accessories  ,3,599,220,UPI
+ORD-1211,26-10-2025,C002,Priya Verma,  Delhi  ,P108,Desk Mat,ACCESSORIES,5,599,220,Cash on Delivery
+ORD-1212,2025/12/03,C009,Arjun Nair,Kochi,P102,Mechanical Keyboard,  Electronics  ,1,2499,1400,Credit Card
+ORD-1213,20-02-2025,C006,Ananya Gupta,pune,P107,Webcam HD,electronics,1,2199,1200,UPI
+ORD-1214,2025-08-01,C001,Aarav Sharma,mumbai,P108,Desk Mat,accessories,1,599,220,Debit Card
+ORD-1215,23-12-2025,C006,Ananya Gupta,PUNE,P108,Desk Mat,Accessories,1,599,220,Cash on Delivery
+ORD-1216,2025-10-10,C002,Priya Verma,  Delhi  ,P103,USB-C Hub,  Accessories  ,2,1299,650,Credit Card
+ORD-1217,2025-11-11,C003,Rohan Patel,  Ahmedabad  ,P107,Webcam HD,electronics,4,2199,1200,UPI
+ORD-1218,07-07-2025,C002,Priya Verma,Delhi,P102,Mechanical Keyboard,ELECTRONICS,5,2499,1400,Credit Card
+ORD-1219,28-06-2025,C010,Meera Das,kolkata,P107,Webcam HD,ELECTRONICS,5,2199,1200,UPI
+ORD-1220,2025-03-02,C010,Meera Das,kolkata,P102,Mechanical Keyboard,  Electronics  ,2,2499,1400,Debit Card
+ORD-1221,2025/09/07,C003,Rohan Patel,ahmedabad,P107,Webcam HD,electronics,4,2199,1200,Credit Card
+ORD-1222,2025-09-06,C008,Neha Joshi,  Chennai  ,P101,Wireless Mouse,  Electronics  ,3,799,450,UPI
+ORD-1223,2025-03-27,C008,Neha Joshi,chennai,P107,Webcam HD,ELECTRONICS,4,2199,1200,Cash on Delivery
+ORD-1224,2025-10-21,C008,Neha Joshi,CHENNAI,P108,Desk Mat,  Accessories  ,5,599,220,UPI
+ORD-1225,17-01-2025,C007,Vikram Singh,Jaipur,P102,Mechanical Keyboard,electronics,2,2499,1400,Debit Card
+ORD-1226,2025/03/26,C010,Meera Das,kolkata,P106,Bluetooth Speaker,AUDIO,5,1999,1050,Cash on Delivery
+ORD-1227,2025/05/29,C010,Meera Das,Kolkata,P103,USB-C Hub,  Accessories  ,3,1299,650,Debit Card
+ORD-1228,2025/03/16,C005,Kabir Khan,hyderabad,P103,USB-C Hub,  Accessories  ,2,1299,650,Credit Card
+ORD-1229,2025/02/08,C005,Kabir Khan,Hyderabad,P107,Webcam HD,ELECTRONICS,4,2199,1200,Cash on Delivery
+ORD-1230,2025/02/17,C008,Neha Joshi,CHENNAI,P106,Bluetooth Speaker,  Audio  ,5,1999,1050,UPI
+ORD-1231,15-06-2025,C007,Vikram Singh,jaipur,P104,Laptop Stand,ACCESSORIES,4,999,400,Debit Card
+ORD-1232,2025-01-09,C001,Aarav Sharma,mumbai,P101,Wireless Mouse,electronics,-1,799,450,Cash on Delivery
+ORD-1233,2025/02/17,C003,Rohan Patel,Ahmedabad,P105,Noise Cancelling Headphones,audio,2,4999,2800,Debit Card
+ORD-1234,2025-12-27,C005,Kabir Khan,,P104,Laptop Stand,accessories,4,999,400,UPI
+ORD-1235,03-03-2025,C008,Neha Joshi,  Chennai  ,P101,Wireless Mouse,Electronics,1,799,450,Debit Card
+ORD-1236,2025/03/10,C006,Ananya Gupta,pune,P105,Noise Cancelling Headphones,audio,2,4999,2800,Cash on Delivery
+ORD-1237,2025-04-22,C004,Sneha Iyer,bengaluru,P103,USB-C Hub,  Accessories  ,4,1299,650,Cash on Delivery
+ORD-1238,2025/05/22,C007,Vikram Singh,JAIPUR,P106,Bluetooth Speaker,AUDIO,2,1999,1050,Credit Card
+ORD-1239,2025-11-27,C010,Meera Das,kolkata,P104,Laptop Stand,  Accessories  ,4,999,400,Debit Card
+ORD-1240,09-03-2025,C002,Priya Verma,  Delhi  ,P101,Wireless Mouse,  Electronics  ,3,799,450,Debit Card
+ORD-1241,08-01-2025,C002,Priya Verma,Delhi,P101,Wireless Mouse,ELECTRONICS,5,799,450,UPI
+ORD-1242,2025/02/12,C009,Arjun Nair,kochi,P107,Webcam HD,electronics,4,2199,1200,Cash on Delivery
+ORD-1243,2025/06/08,C003,Rohan Patel,ahmedabad,P106,Bluetooth Speaker,  Audio  ,4,1999,1050,UPI
+ORD-1244,2025-03-03,C010,Meera Das,Kolkata,P101,Wireless Mouse,ELECTRONICS,3,799,450,Credit Card
+ORD-1245,21-06-2025,C003,Rohan Patel,Ahmedabad,P105,Noise Cancelling Headphones,Audio,1,4999,2800,UPI
+ORD-1246,2025-10-18,C009,Arjun Nair,KOCHI,P106,Bluetooth Speaker,Audio,1,1999,1050,Cash on Delivery
+ORD-1247,2025-05-06,C009,Arjun Nair,  Kochi  ,P101,Wireless Mouse,Electronics,1,799,450,UPI
+ORD-1248,2025/08/02,C007,Vikram Singh,Jaipur,P104,Laptop Stand,Accessories,3,999,400,Credit Card
+ORD-1249,27-08-2025,C009,Arjun Nair,KOCHI,P101,Wireless Mouse,Electronics,4,799,450,UPI
+ORD-1250,26-08-2025,C005,Kabir Khan,  Hyderabad  ,P105,Noise Cancelling Headphones,audio,5,4999,2800,Credit Card
+ORD-1251,2025/11/22,C007,,JAIPUR,P101,Wireless Mouse,ELECTRONICS,2,799,450,Debit Card
+ORD-1252,2025-01-31,C009,Arjun Nair,Kochi,P104,Laptop Stand,  Accessories  ,4,999,400,Cash on Delivery
+ORD-1253,2025-09-16,C006,Ananya Gupta,  Pune  ,P108,Desk Mat,  Accessories  ,1,599,220,UPI
+ORD-1254,11-06-2025,C003,Rohan Patel,AHMEDABAD,P104,Laptop Stand,Accessories,3,999,400,Debit Card
+ORD-1255,26-03-2025,C003,Rohan Patel,  Ahmedabad  ,P102,Mechanical Keyboard,electronics,2,2499,1400,UPI
+ORD-1256,2025/03/22,C008,Neha Joshi,Chennai,P105,Noise Cancelling Headphones,audio,1,4999,2800,UPI
+ORD-1257,13-12-2025,C004,Sneha Iyer,bengaluru,P106,Bluetooth Speaker,  Audio  ,4,1999,1050,UPI
+ORD-1258,2025-02-22,C009,Arjun Nair,Kochi,P104,Laptop Stand,accessories,1,999,400,Cash on Delivery
+ORD-1259,2025-02-08,C007,Vikram Singh,jaipur,P106,Bluetooth Speaker,audio,1,1999,1050,Debit Card
+ORD-1260,2025-01-26,C006,Ananya Gupta,  Pune  ,P102,Mechanical Keyboard,Electronics,1,2499,1400,Cash on Delivery
+ORD-1261,06-04-2025,C007,Vikram Singh,jaipur,P103,USB-C Hub,accessories,3,1299,650,Credit Card
+ORD-1262,2025-02-01,C008,Neha Joshi,chennai,P107,Webcam HD,electronics,5,2199,1200,Cash on Delivery
+ORD-1263,2025/09/03,C009,Arjun Nair,KOCHI,P101,Wireless Mouse,  Electronics  ,4,799,450,Debit Card
+ORD-1264,16-01-2025,C001,Aarav Sharma,  Mumbai  ,P106,Bluetooth Speaker,audio,5,1999,1050,Credit Card
+ORD-1265,2025/10/01,C002,Priya Verma,delhi,P104,Laptop Stand,  Accessories  ,2,999,400,Debit Card
+ORD-1266,24-12-2025,C003,Rohan Patel,Ahmedabad,P103,USB-C Hub,accessories,2,1299,650,Debit Card
+ORD-1267,31-03-2025,C004,Sneha Iyer,,P108,Desk Mat,Accessories,5,599,220,Debit Card
+ORD-1268,08-03-2025,C001,Aarav Sharma,MUMBAI,P106,Bluetooth Speaker,audio,5,1999,1050,Credit Card
+ORD-1269,2025/12/27,C009,Arjun Nair,Kochi,P106,Bluetooth Speaker,audio,1,1999,1050,Debit Card
+ORD-1270,2025/12/29,C007,Vikram Singh,JAIPUR,P108,Desk Mat,accessories,3,599,220,Credit Card
+ORD-1271,2025/12/26,C005,Kabir Khan,Hyderabad,P103,USB-C Hub,accessories,2,1299,650,UPI
+ORD-1272,2025-02-09,C002,Priya Verma,DELHI,P108,Desk Mat,Accessories,2,599,220,Debit Card
+ORD-1273,2025-04-18,C006,Ananya Gupta,PUNE,P108,Desk Mat,Accessories,1,599,220,Debit Card
+ORD-1274,10-09-2025,C008,Neha Joshi,  Chennai  ,P107,Webcam HD,electronics,2,2199,1200,Cash on Delivery
+ORD-1275,13-06-2025,C002,Priya Verma,Delhi,P101,Wireless Mouse,electronics,3,799,450,UPI
+ORD-1276,2025-12-27,C009,Arjun Nair,kochi,P102,Mechanical Keyboard,Electronics,3,2499,1400,Cash on Delivery
+ORD-1277,05-12-2025,C004,Sneha Iyer,Bengaluru,P104,Laptop Stand,  Accessories  ,4,999,400,Debit Card
+ORD-1278,2025/05/31,C006,Ananya Gupta,  Pune  ,P101,Wireless Mouse,ELECTRONICS,0,799,450,UPI
+ORD-1279,30-08-2025,C008,Neha Joshi,CHENNAI,P102,Mechanical Keyboard,electronics,3,2499,1400,Cash on Delivery
+ORD-1280,23-01-2025,C007,Vikram Singh,JAIPUR,P106,Bluetooth Speaker,Audio,2,1999,1050,Cash on Delivery
+ORD-1281,2025-10-29,C002,Priya Verma,  Delhi  ,P102,Mechanical Keyboard,  Electronics  ,3,2499,1400,Cash on Delivery
+ORD-1282,2025/07/22,C004,Sneha Iyer,,P108,Desk Mat,accessories,3,599,220,UPI
+ORD-1283,2025-04-09,C008,Neha Joshi,Chennai,P103,USB-C Hub,accessories,2,1299,650,Credit Card
+ORD-1284,2025/07/18,C005,Kabir Khan,HYDERABAD,P106,Bluetooth Speaker,Audio,1,1999,1050,UPI
+ORD-1285,2025-03-18,C010,Meera Das,Kolkata,P107,Webcam HD,Electronics,1,2199,1200,Cash on Delivery
+ORD-1286,2025/07/16,C009,Arjun Nair,  Kochi  ,P106,Bluetooth Speaker,audio,4,1999,1050,Debit Card
+ORD-1287,2025-12-20,C007,Vikram Singh,  Jaipur  ,P101,Wireless Mouse,Electronics,4,799,450,Debit Card
+ORD-1288,2025/12/23,C005,Kabir Khan,hyderabad,P105,Noise Cancelling Headphones,  Audio  ,3,4999,2800,Cash on Delivery
+ORD-1289,07-04-2025,C006,Ananya Gupta,  Pune  ,P105,Noise Cancelling Headphones,AUDIO,4,4999,2800,UPI
+ORD-1290,2025/12/30,C009,Arjun Nair,Kochi,P103,USB-C Hub,accessories,1,1299,650,Debit Card
+ORD-1291,2025/07/04,C004,Sneha Iyer,BENGALURU,P101,Wireless Mouse,Electronics,4,799,450,UPI
+ORD-1292,01-04-2025,C004,Sneha Iyer,BENGALURU,P106,Bluetooth Speaker,AUDIO,4,1999,1050,Cash on Delivery
+ORD-1293,2025-01-26,C002,Priya Verma,delhi,P105,Noise Cancelling Headphones,audio,1,4999,2800,Cash on Delivery
+ORD-1294,2025/03/09,C007,Vikram Singh,Jaipur,P101,Wireless Mouse,ELECTRONICS,1,799,450,Cash on Delivery
+ORD-1295,24-08-2025,C005,Kabir Khan,HYDERABAD,P107,Webcam HD,  Electronics  ,4,2199,1200,Debit Card
+ORD-1296,2025/06/02,C001,Aarav Sharma,Mumbai,P106,Bluetooth Speaker,AUDIO,5,1999,1050,Debit Card
+ORD-1297,2025-09-22,C005,Kabir Khan,  Hyderabad  ,P105,Noise Cancelling Headphones,Audio,2,4999,2800,Credit Card
+ORD-1298,2025/07/18,C005,Kabir Khan,,P105,Noise Cancelling Headphones,audio,4,4999,2800,Cash on Delivery
+ORD-1299,2025/03/29,C004,Sneha Iyer,bengaluru,P108,Desk Mat,ACCESSORIES,3,599,220,Debit Card
+ORD-1300,24-04-2025,C009,Arjun Nair,KOCHI,P103,USB-C Hub,ACCESSORIES,3,1299,650,UPI
+ORD-1301,2025/01/28,C005,Kabir Khan,Hyderabad,P108,Desk Mat,Accessories,1,599,220,Cash on Delivery
+ORD-1302,2025-03-19,C007,Vikram Singh,JAIPUR,P105,Noise Cancelling Headphones,  Audio  ,4,4999,2800,UPI
+ORD-1303,2025-11-20,C003,,Ahmedabad,P102,Mechanical Keyboard,electronics,4,2499,1400,Debit Card
+ORD-1304,11-11-2025,C003,Rohan Patel,  Ahmedabad  ,P108,Desk Mat,Accessories,1,599,220,Credit Card
+ORD-1305,2025-09-29,C004,,,P106,Bluetooth Speaker,audio,1,1999,1050,Debit Card
+ORD-1306,2025/07/16,C006,Ananya Gupta,pune,P105,Noise Cancelling Headphones,AUDIO,2,4999,2800,UPI
+ORD-1307,25-06-2025,C009,Arjun Nair,kochi,P106,Bluetooth Speaker,  Audio  ,4,1999,1050,Credit Card
+ORD-1307,25-06-2025,C009,Arjun Nair,kochi,P106,Bluetooth Speaker,  Audio  ,4,1999,1050,Credit Card
+ORD-1308,2025/10/29,C004,Sneha Iyer,BENGALURU,P103,USB-C Hub,  Accessories  ,2,1299,650,UPI
+ORD-1309,2025-12-05,C005,Kabir Khan,Hyderabad,P101,Wireless Mouse,  Electronics  ,5,799,450,UPI
+ORD-1310,2025/04/16,C009,Arjun Nair,Kochi,P105,Noise Cancelling Headphones,AUDIO,4,4999,2800,Credit Card
+ORD-1311,2025-05-25,C003,Rohan Patel,  Ahmedabad  ,P107,Webcam HD,ELECTRONICS,1,2199,1200,UPI
+ORD-1312,2025-03-24,C004,Sneha Iyer,bengaluru,P106,Bluetooth Speaker,audio,4,1999,1050,Debit Card
+ORD-1312,2025-03-24,C004,Sneha Iyer,bengaluru,P106,Bluetooth Speaker,audio,4,1999,1050,Debit Card
+ORD-1313,2025-03-18,C002,Priya Verma,Delhi,P102,Mechanical Keyboard,ELECTRONICS,5,2499,1400,Cash on Delivery
+ORD-1314,2025-01-26,C008,Neha Joshi,Chennai,P105,Noise Cancelling Headphones,AUDIO,3,4999,2800,Cash on Delivery
+ORD-1315,2025/03/12,C002,Priya Verma,DELHI,P102,Mechanical Keyboard,ELECTRONICS,1,2499,1400,UPI
+ORD-1316,28-02-2025,C002,Priya Verma,  Delhi  ,P106,Bluetooth Speaker,  Audio  ,3,1999,1050,Credit Card
+ORD-1317,2025-03-23,C003,Rohan Patel,  Ahmedabad  ,P102,Mechanical Keyboard,electronics,2,2499,1400,UPI
+ORD-1318,2025-09-07,C006,Ananya Gupta,  Pune  ,P101,Wireless Mouse,ELECTRONICS,2,799,450,Cash on Delivery
+ORD-1318,2025-09-07,C006,Ananya Gupta,  Pune  ,P101,Wireless Mouse,ELECTRONICS,2,799,450,Cash on Delivery
+ORD-1319,2025/08/10,C009,Arjun Nair,  Kochi  ,P104,Laptop Stand,  Accessories  ,3,999,400,UPI
+ORD-1320,16-09-2025,C009,Arjun Nair,kochi,P101,Wireless Mouse,electronics,1,799,450,Credit Card
+ORD-1321,2025/10/09,C005,Kabir Khan,hyderabad,P101,Wireless Mouse,  Electronics  ,5,799,450,Credit Card
+ORD-1322,2025/09/12,C008,Neha Joshi,Chennai,P108,Desk Mat,Accessories,3,599,220,UPI
+ORD-1323,2025/12/02,C010,Meera Das,KOLKATA,P105,Noise Cancelling Headphones,audio,5,4999,2800,Credit Card
+ORD-1324,2025-02-28,C006,,pune,P108,Desk Mat,ACCESSORIES,3,599,220,Cash on Delivery
+ORD-1325,2025-09-10,C006,Ananya Gupta,  Pune  ,P102,Mechanical Keyboard,electronics,1,2499,1400,Credit Card
+ORD-1326,2025-06-23,C007,Vikram Singh,Jaipur,P104,Laptop Stand,Accessories,4,999,400,Credit Card
+ORD-1327,2025-09-13,C008,Neha Joshi,Chennai,P108,Desk Mat,  Accessories  ,5,599,220,Credit Card
+ORD-1328,2025/07/18,C003,Rohan Patel,AHMEDABAD,P103,USB-C Hub,accessories,2,1299,650,UPI
+ORD-1329,12-03-2025,C006,Ananya Gupta,PUNE,P105,Noise Cancelling Headphones,AUDIO,4,4999,2800,Credit Card
+ORD-1330,2025/11/16,C009,Arjun Nair,KOCHI,P104,Laptop Stand,accessories,2,999,400,Credit Card
+ORD-1331,2025/10/26,C006,Ananya Gupta,  Pune  ,P102,Mechanical Keyboard,ELECTRONICS,3,2499,1400,Cash on Delivery
+ORD-1332,13-01-2025,C007,Vikram Singh,Jaipur,P101,Wireless Mouse,electronics,5,799,450,UPI
+ORD-1333,2025/04/15,C005,Kabir Khan,,P103,USB-C Hub,accessories,1,1299,650,Debit Card
+ORD-1334,2025/12/21,C009,Arjun Nair,  Kochi  ,P107,Webcam HD,ELECTRONICS,2,2199,1200,Debit Card
+ORD-1335,14-11-2025,C001,Aarav Sharma,MUMBAI,P101,Wireless Mouse,electronics,3,799,450,Credit Card
+ORD-1336,2025-12-16,C004,Sneha Iyer,bengaluru,P105,Noise Cancelling Headphones,Audio,4,4999,2800,Credit Card
+ORD-1337,27-10-2025,C009,Arjun Nair,,P105,Noise Cancelling Headphones,Audio,2,4999,2800,Credit Card
+ORD-1338,2025/09/09,C006,Ananya Gupta,Pune,P101,Wireless Mouse,electronics,5,799,450,Debit Card
+ORD-1339,2025/08/01,C009,Arjun Nair,Kochi,P102,Mechanical Keyboard,ELECTRONICS,5,2499,1400,Credit Card
+ORD-1340,2025/10/15,C005,Kabir Khan,,P104,Laptop Stand,accessories,5,999,400,Cash on Delivery
+ORD-1341,2025/05/12,C006,Ananya Gupta,Pune,P107,Webcam HD,ELECTRONICS,1,2199,1200,Cash on Delivery
+ORD-1342,2025/06/01,C009,Arjun Nair,Kochi,P108,Desk Mat,Accessories,4,599,220,UPI
+ORD-1343,2025/04/16,C004,Sneha Iyer,  Bengaluru  ,P104,Laptop Stand,accessories,4,999,400,UPI
+ORD-1343,2025/04/16,C004,Sneha Iyer,  Bengaluru  ,P104,Laptop Stand,accessories,4,999,400,UPI
+ORD-1344,2025-01-28,C006,Ananya Gupta,Pune,P101,Wireless Mouse,ELECTRONICS,1,799,450,UPI
+ORD-1345,09-01-2025,C008,Neha Joshi,Chennai,P107,Webcam HD,Electronics,4,2199,1200,Debit Card
+ORD-1346,2025/05/29,C002,Priya Verma,Delhi,P106,Bluetooth Speaker,  Audio  ,5,1999,1050,UPI
+ORD-1347,2025/03/11,C001,Aarav Sharma,MUMBAI,P108,Desk Mat,ACCESSORIES,2,599,220,Credit Card
+ORD-1348,2025/01/03,C001,Aarav Sharma,Mumbai,P103,USB-C Hub,ACCESSORIES,1,1299,650,UPI
+ORD-1349,2025/04/24,C009,Arjun Nair,kochi,P103,USB-C Hub,Accessories,2,1299,650,Credit Card
+ORD-1350,2025/05/29,C009,Arjun Nair,Kochi,P108,Desk Mat,ACCESSORIES,5,599,220,UPI
+ORD-1351,10-04-2025,C004,Sneha Iyer,BENGALURU,P102,Mechanical Keyboard,electronics,3,2499,1400,UPI
+ORD-1352,03-01-2025,C006,Ananya Gupta,pune,P106,Bluetooth Speaker,AUDIO,4,1999,1050,Credit Card
+ORD-1353,17-08-2025,C003,Rohan Patel,  Ahmedabad  ,P106,Bluetooth Speaker,Audio,4,1999,1050,Cash on Delivery
+ORD-1354,2025-02-08,C003,Rohan Patel,Ahmedabad,P104,Laptop Stand,accessories,3,999,400,UPI
+ORD-1355,2025-12-01,C009,Arjun Nair,kochi,P105,Noise Cancelling Headphones,AUDIO,5,4999,2800,Cash on Delivery
+ORD-1356,2025-09-15,C009,Arjun Nair,kochi,P102,Mechanical Keyboard,electronics,4,2499,1400,Debit Card
+ORD-1357,2025-01-21,C010,Meera Das,kolkata,P103,USB-C Hub,Accessories,4,1299,650,Debit Card
+ORD-1358,2025-08-21,C009,Arjun Nair,,P106,Bluetooth Speaker,AUDIO,4,1999,1050,Cash on Delivery
+ORD-1359,2025/07/07,C005,Kabir Khan,Hyderabad,P103,USB-C Hub,accessories,4,1299,650,Cash on Delivery
+ORD-1360,2025-11-06,C006,Ananya Gupta,pune,P106,Bluetooth Speaker,AUDIO,4,1999,1050,Cash on Delivery
+ORD-1361,2025-12-05,C003,Rohan Patel,AHMEDABAD,P103,USB-C Hub,  Accessories  ,3,1299,650,UPI
+ORD-1362,2025-05-05,C010,Meera Das,kolkata,P103,USB-C Hub,accessories,4,1299,650,UPI
+ORD-1363,2025/11/03,C005,Kabir Khan,HYDERABAD,P103,USB-C Hub,  Accessories  ,5,1299,650,Cash on Delivery
+ORD-1364,2025-10-26,C003,Rohan Patel,AHMEDABAD,P104,Laptop Stand,  Accessories  ,4,999,400,Credit Card
+ORD-1365,2025-03-09,C002,Priya Verma,,P104,Laptop Stand,  Accessories  ,4,999,400,Cash on Delivery
+ORD-1366,2025/11/11,C010,Meera Das,,P102,Mechanical Keyboard,Electronics,2,2499,1400,Cash on Delivery
+ORD-1367,2025-07-09,C003,Rohan Patel,  Ahmedabad  ,P101,Wireless Mouse,  Electronics  ,4,799,450,Cash on Delivery
+ORD-1368,11-05-2025,C010,Meera Das,Kolkata,P102,Mechanical Keyboard,  Electronics  ,4,2499,1400,Credit Card
+ORD-1369,2025-09-24,C001,Aarav Sharma,mumbai,P101,Wireless Mouse,ELECTRONICS,5,799,450,UPI
+ORD-1370,17-10-2025,C007,Vikram Singh,  Jaipur  ,P105,Noise Cancelling Headphones,  Audio  ,3,4999,2800,Cash on Delivery
+ORD-1371,23-10-2025,C009,Arjun Nair,  Kochi  ,P108,Desk Mat,Accessories,3,599,220,Debit Card
+ORD-1372,18-09-2025,C008,Neha Joshi,Chennai,P103,USB-C Hub,Accessories,1,1299,650,Credit Card
+ORD-1373,2025-02-15,C003,Rohan Patel,AHMEDABAD,P108,Desk Mat,  Accessories  ,5,599,220,Cash on Delivery
+ORD-1374,2025/03/31,C007,Vikram Singh,Jaipur,P105,Noise Cancelling Headphones,AUDIO,5,4999,2800,UPI
+ORD-1375,2025-12-12,C010,Meera Das,Kolkata,P104,Laptop Stand,ACCESSORIES,5,999,400,Credit Card
+ORD-1376,2025-09-23,C006,Ananya Gupta,Pune,P107,Webcam HD,ELECTRONICS,4,2199,1200,Credit Card
+ORD-1377,21-08-2025,C005,Kabir Khan,HYDERABAD,P104,Laptop Stand,Accessories,5,999,400,Credit Card
+ORD-1378,2025/10/03,C006,Ananya Gupta,  Pune  ,P102,Mechanical Keyboard,electronics,5,2499,1400,Debit Card
+ORD-1379,2025-09-04,C008,Neha Joshi,  Chennai  ,P108,Desk Mat,accessories,5,599,220,UPI
+ORD-1380,25-12-2025,C007,Vikram Singh,Jaipur,P106,Bluetooth Speaker,AUDIO,5,1999,1050,UPI
+ORD-1381,2025/04/22,C003,Rohan Patel,ahmedabad,P108,Desk Mat,accessories,3,599,220,Debit Card
+ORD-1382,13-11-2025,C004,Sneha Iyer,Bengaluru,P104,Laptop Stand,  Accessories  ,2,999,400,Credit Card
+ORD-1383,14-11-2025,C009,Arjun Nair,KOCHI,P101,Wireless Mouse,ELECTRONICS,4,799,450,Debit Card
+ORD-1384,2025/09/02,C010,Meera Das,,P103,USB-C Hub,accessories,1,1299,650,Cash on Delivery
+ORD-1385,2025/01/07,C002,Priya Verma,Delhi,P108,Desk Mat,ACCESSORIES,3,599,220,UPI
+ORD-1386,10-11-2025,C005,Kabir Khan,  Hyderabad  ,P104,Laptop Stand,ACCESSORIES,3,999,400,Cash on Delivery
+ORD-1387,2025-10-20,C007,Vikram Singh,jaipur,P105,Noise Cancelling Headphones,audio,4,4999,2800,Credit Card
+ORD-1388,2025-08-31,C007,Vikram Singh,  Jaipur  ,P104,Laptop Stand,ACCESSORIES,2,999,400,Credit Card
+ORD-1389,2025-07-23,C005,Kabir Khan,Hyderabad,P105,Noise Cancelling Headphones,Audio,5,4999,2800,UPI
+ORD-1390,2025/10/14,C006,Ananya Gupta,PUNE,P105,Noise Cancelling Headphones,AUDIO,3,4999,2800,Debit Card
+ORD-1391,26-05-2025,C010,Meera Das,  Kolkata  ,P104,Laptop Stand,Accessories,5,999,400,Credit Card
+ORD-1392,24-11-2025,C005,Kabir Khan,  Hyderabad  ,P108,Desk Mat,accessories,2,599,220,Credit Card
+ORD-1393,2025/11/06,C006,Ananya Gupta,  Pune  ,P106,Bluetooth Speaker,  Audio  ,3,1999,1050,Debit Card
+ORD-1394,05-12-2025,C003,Rohan Patel,Ahmedabad,P101,Wireless Mouse,Electronics,2,799,450,Credit Card
+ORD-1395,2025-09-26,C008,Neha Joshi,chennai,P101,Wireless Mouse,  Electronics  ,1,799,450,Cash on Delivery
+ORD-1396,2025/03/09,C004,Sneha Iyer,Bengaluru,P105,Noise Cancelling Headphones,AUDIO,4,4999,2800,Credit Card
+ORD-1397,2025/03/11,C008,Neha Joshi,  Chennai  ,P105,Noise Cancelling Headphones,  Audio  ,5,4999,2800,Cash on Delivery
+ORD-1398,2025-10-04,C009,Arjun Nair,  Kochi  ,P105,Noise Cancelling Headphones,audio,3,4999,2800,Cash on Delivery
+ORD-1399,2025/08/29,C001,Aarav Sharma,,P103,USB-C Hub,  Accessories  ,3,1299,650,Debit Card
+ORD-1400,2025/01/04,C007,Vikram Singh,  Jaipur  ,P105,Noise Cancelling Headphones,audio,5,4999,2800,Credit Card
+ORD-1401,10-02-2025,C007,Vikram Singh,JAIPUR,P107,Webcam HD,ELECTRONICS,2,2199,1200,Debit Card
+ORD-1402,2025/02/26,C002,Priya Verma,  Delhi  ,P103,USB-C Hub,accessories,2,1299,650,Debit Card
+ORD-1403,2025-04-06,C003,Rohan Patel,ahmedabad,P101,Wireless Mouse,electronics,5,799,450,UPI
+ORD-1404,04-08-2025,C001,Aarav Sharma,  Mumbai  ,P108,Desk Mat,Accessories,2,599,220,Debit Card
+ORD-1405,2025/02/06,C003,Rohan Patel,ahmedabad,P101,Wireless Mouse,  Electronics  ,3,799,450,Cash on Delivery
+ORD-1406,2025/05/07,C002,Priya Verma,delhi,P104,Laptop Stand,accessories,4,999,400,Cash on Delivery
+ORD-1407,2025/10/09,C005,Kabir Khan,  Hyderabad  ,P106,Bluetooth Speaker,Audio,2,1999,1050,UPI
+ORD-1408,2025-06-16,C004,Sneha Iyer,BENGALURU,P102,Mechanical Keyboard,electronics,2,2499,1400,Cash on Delivery
+ORD-1408,2025-06-16,C004,Sneha Iyer,BENGALURU,P102,Mechanical Keyboard,electronics,2,2499,1400,Cash on Delivery
+ORD-1409,2025-07-10,C001,Aarav Sharma,  Mumbai  ,P108,Desk Mat,Accessories,5,599,220,Credit Card
+ORD-1410,30-04-2025,C003,Rohan Patel,AHMEDABAD,P102,Mechanical Keyboard,electronics,2,2499,1400,Cash on Delivery
+ORD-1410,30-04-2025,C003,Rohan Patel,AHMEDABAD,P102,Mechanical Keyboard,electronics,2,2499,1400,Cash on Delivery
+ORD-1411,21-01-2025,C007,Vikram Singh,JAIPUR,P106,Bluetooth Speaker,audio,2,1999,1050,Debit Card
+ORD-1412,2025/02/05,C006,Ananya Gupta,PUNE,P108,Desk Mat,  Accessories  ,3,599,220,Credit Card
+ORD-1412,2025/02/05,C006,Ananya Gupta,PUNE,P108,Desk Mat,  Accessories  ,3,599,220,Credit Card
+ORD-1413,14-11-2025,C009,Arjun Nair,kochi,P107,Webcam HD,  Electronics  ,2,2199,1200,UPI
+ORD-1414,15-06-2025,C008,Neha Joshi,Chennai,P103,USB-C Hub,Accessories,5,1299,650,Debit Card
+ORD-1415,24-02-2025,C003,Rohan Patel,Ahmedabad,P103,USB-C Hub,  Accessories  ,1,1299,650,Credit Card
+ORD-1416,2025/04/24,C010,Meera Das,Kolkata,P105,Noise Cancelling Headphones,  Audio  ,1,4999,2800,Debit Card
+ORD-1417,2025/10/13,C002,Priya Verma,  Delhi  ,P108,Desk Mat,Accessories,1,599,220,Debit Card
+ORD-1418,2025-02-09,C005,Kabir Khan,Hyderabad,P101,Wireless Mouse,  Electronics  ,1,799,450,Debit Card
+ORD-1419,2025/10/13,C009,Arjun Nair,Kochi,P104,Laptop Stand,  Accessories  ,5,999,400,Credit Card
+ORD-1420,09-10-2025,C007,Vikram Singh,jaipur,P102,Mechanical Keyboard,ELECTRONICS,2,2499,1400,Credit Card
+ORD-1421,21-11-2025,C009,Arjun Nair,KOCHI,P106,Bluetooth Speaker,audio,3,1999,1050,Cash on Delivery
+ORD-1422,18-08-2025,C009,Arjun Nair,,P105,Noise Cancelling Headphones,Audio,3,4999,2800,Cash on Delivery
+ORD-1423,20-04-2025,C005,Kabir Khan,,P101,Wireless Mouse,ELECTRONICS,3,799,450,Credit Card
+ORD-1424,24-08-2025,C009,Arjun Nair,KOCHI,P103,USB-C Hub,accessories,1,1299,650,UPI
+ORD-1425,2025-10-19,C005,Kabir Khan,HYDERABAD,P102,Mechanical Keyboard,Electronics,5,2499,1400,Cash on Delivery
+ORD-1426,2025-02-10,C005,Kabir Khan,HYDERABAD,P101,Wireless Mouse,  Electronics  ,5,799,450,Cash on Delivery
+ORD-1427,2025/11/21,C002,Priya Verma,DELHI,P104,Laptop Stand,accessories,5,999,400,UPI
+ORD-1428,2025/08/17,C004,Sneha Iyer,Bengaluru,P103,USB-C Hub,  Accessories  ,1,1299,650,Cash on Delivery
+ORD-1429,08-10-2025,C006,Ananya Gupta,  Pune  ,P102,Mechanical Keyboard,electronics,4,2499,1400,UPI
+ORD-1430,2025/11/30,C008,Neha Joshi,chennai,P104,Laptop Stand,  Accessories  ,4,999,400,Cash on Delivery
+ORD-1431,05-08-2025,C010,Meera Das,KOLKATA,P102,Mechanical Keyboard,ELECTRONICS,1,2499,1400,Cash on Delivery
+ORD-1432,2025-08-14,C006,Ananya Gupta,pune,P108,Desk Mat,Accessories,5,599,220,Credit Card
+ORD-1433,2025-05-28,C001,Aarav Sharma,Mumbai,P104,Laptop Stand,ACCESSORIES,5,999,400,Credit Card
+ORD-1434,08-10-2025,C009,Arjun Nair,kochi,P104,Laptop Stand,  Accessories  ,2,999,400,Debit Card
+ORD-1435,31-01-2025,C009,Arjun Nair,KOCHI,P101,Wireless Mouse,Electronics,3,799,450,Credit Card
+ORD-1436,2025/05/30,C005,Kabir Khan,  Hyderabad  ,P106,Bluetooth Speaker,AUDIO,1,1999,1050,UPI
+ORD-1437,14-09-2025,C010,Meera Das,Kolkata,P102,Mechanical Keyboard,ELECTRONICS,2,2499,1400,Credit Card
+ORD-1438,17-12-2025,C007,Vikram Singh,JAIPUR,P103,USB-C Hub,ACCESSORIES,1,1299,650,Debit Card
+ORD-1439,2025-04-26,C005,Kabir Khan,  Hyderabad  ,P107,Webcam HD,  Electronics  ,1,2199,1200,Debit Card
+ORD-1440,2025-10-21,C010,Meera Das,KOLKATA,P104,Laptop Stand,accessories,4,999,400,Credit Card
+ORD-1441,2025/12/19,C003,Rohan Patel,ahmedabad,P104,Laptop Stand,accessories,2,999,400,Debit Card
+ORD-1442,2025/10/13,C010,Meera Das,Kolkata,P103,USB-C Hub,accessories,3,1299,650,UPI
+ORD-1443,2025/08/15,C006,Ananya Gupta,PUNE,P107,Webcam HD,electronics,4,2199,1200,Debit Card
+ORD-1444,2025-11-02,C010,Meera Das,Kolkata,P105,Noise Cancelling Headphones,  Audio  ,5,4999,2800,Credit Card
+ORD-1445,18-07-2025,C010,Meera Das,kolkata,P108,Desk Mat,Accessories,3,599,220,Credit Card
+ORD-1446,2025-02-03,C007,Vikram Singh,  Jaipur  ,P104,Laptop Stand,ACCESSORIES,2,999,400,Credit Card
+ORD-1447,2025/11/08,C004,Sneha Iyer,BENGALURU,P107,Webcam HD,Electronics,4,2199,1200,UPI
+ORD-1448,2025/09/23,C008,Neha Joshi,Chennai,P108,Desk Mat,Accessories,1,599,220,Credit Card
+ORD-1449,2025-08-25,C008,Neha Joshi,Chennai,P107,Webcam HD,  Electronics  ,3,2199,1200,Debit Card
+ORD-1450,2025/04/03,C008,Neha Joshi,chennai,P102,Mechanical Keyboard,Electronics,5,2499,1400,UPI
+ORD-1451,09-05-2025,C010,Meera Das,kolkata,P104,Laptop Stand,Accessories,4,999,400,UPI
+ORD-1452,2025/09/19,C006,Ananya Gupta,  Pune  ,P102,Mechanical Keyboard,electronics,5,2499,1400,Cash on Delivery
+ORD-1453,2025/04/02,C010,Meera Das,KOLKATA,P103,USB-C Hub,  Accessories  ,2,1299,650,Credit Card
+ORD-1454,2025/01/02,C003,Rohan Patel,Ahmedabad,P102,Mechanical Keyboard,Electronics,2,2499,1400,Credit Card
+ORD-1455,21-08-2025,C008,Neha Joshi,Chennai,P104,Laptop Stand,accessories,2,999,400,Cash on Delivery
+ORD-1456,2025-03-16,C003,Rohan Patel,AHMEDABAD,P101,Wireless Mouse,Electronics,3,799,450,UPI
+ORD-1457,2025/08/22,C003,Rohan Patel,Ahmedabad,P103,USB-C Hub,ACCESSORIES,3,1299,650,Credit Card
+ORD-1458,30-05-2025,C002,Priya Verma,DELHI,P107,Webcam HD,electronics,5,2199,1200,UPI
+ORD-1459,2025/09/05,C010,Meera Das,KOLKATA,P101,Wireless Mouse,ELECTRONICS,1,799,450,UPI
+ORD-1460,2025/09/24,C010,Meera Das,  Kolkata  ,P106,Bluetooth Speaker,audio,2,1999,1050,Cash on Delivery
+ORD-1461,2025/08/27,C004,Sneha Iyer,bengaluru,P101,Wireless Mouse,  Electronics  ,1,799,450,UPI
+ORD-1462,20-12-2025,C006,Ananya Gupta,Pune,P104,Laptop Stand,ACCESSORIES,1,999,400,Credit Card
+ORD-1463,2025/10/19,C002,Priya Verma,delhi,P106,Bluetooth Speaker,  Audio  ,3,1999,1050,Cash on Delivery
+ORD-1464,18-11-2025,C001,Aarav Sharma,MUMBAI,P103,USB-C Hub,Accessories,4,1299,650,Credit Card
+ORD-1465,2025/04/17,C005,Kabir Khan,HYDERABAD,P106,Bluetooth Speaker,Audio,5,1999,1050,UPI
+ORD-1466,2025/04/06,C007,Vikram Singh,JAIPUR,P103,USB-C Hub,Accessories,5,1299,650,Cash on Delivery
+ORD-1467,20-08-2025,C002,Priya Verma,DELHI,P108,Desk Mat,Accessories,2,599,220,Debit Card
+ORD-1468,2025/09/05,C002,Priya Verma,DELHI,P108,Desk Mat,ACCESSORIES,5,599,220,UPI
+ORD-1469,2025/04/16,C003,Rohan Patel,,P102,Mechanical Keyboard,Electronics,5,2499,1400,Credit Card
+ORD-1469,2025/04/16,C003,Rohan Patel,,P102,Mechanical Keyboard,Electronics,5,2499,1400,Credit Card
+ORD-1470,2025-01-24,C001,,MUMBAI,P102,Mechanical Keyboard,electronics,3,2499,1400,Cash on Delivery
+ORD-1471,2025/08/14,C004,Sneha Iyer,bengaluru,P105,Noise Cancelling Headphones,Audio,3,4999,2800,Debit Card
+ORD-1472,27-12-2025,C006,Ananya Gupta,pune,P106,Bluetooth Speaker,AUDIO,3,1999,1050,Credit Card
+ORD-1473,2025-12-12,C001,Aarav Sharma,Mumbai,P103,USB-C Hub,  Accessories  ,1,1299,650,Cash on Delivery
+ORD-1474,2025/08/27,C005,Kabir Khan,  Hyderabad  ,P106,Bluetooth Speaker,  Audio  ,2,1999,1050,UPI
+ORD-1475,06-07-2025,C004,Sneha Iyer,BENGALURU,P103,USB-C Hub,  Accessories  ,5,1299,650,Debit Card
+ORD-1476,03-09-2025,C002,Priya Verma,DELHI,P108,Desk Mat,accessories,1,599,220,Debit Card
+ORD-1477,2025/06/04,C007,Vikram Singh,  Jaipur  ,P102,Mechanical Keyboard,electronics,3,2499,1400,UPI
+ORD-1478,2025/12/22,C007,Vikram Singh,  Jaipur  ,P102,Mechanical Keyboard,electronics,3,2499,1400,Credit Card
+ORD-1479,2025/06/16,C002,Priya Verma,  Delhi  ,P108,Desk Mat,Accessories,1,599,220,Cash on Delivery
+ORD-1480,2025/11/27,C010,Meera Das,kolkata,P107,Webcam HD,Electronics,3,2199,1200,Cash on Delivery
+ORD-1481,2025/07/19,C003,Rohan Patel,ahmedabad,P108,Desk Mat,ACCESSORIES,5,599,220,Debit Card
+ORD-1482,2025-10-26,C005,Kabir Khan,  Hyderabad  ,P107,Webcam HD,Electronics,3,2199,1200,UPI
+ORD-1483,26-02-2025,C009,Arjun Nair,kochi,P101,Wireless Mouse,ELECTRONICS,1,799,450,Debit Card
+ORD-1484,2025-12-06,C007,Vikram Singh,jaipur,P107,Webcam HD,ELECTRONICS,4,2199,1200,Credit Card
+ORD-1485,2025-01-06,C003,Rohan Patel,ahmedabad,P105,Noise Cancelling Headphones,  Audio  ,2,4999,2800,Credit Card
+ORD-1486,2025/08/22,C003,Rohan Patel,  Ahmedabad  ,P102,Mechanical Keyboard,  Electronics  ,2,2499,1400,Cash on Delivery
+ORD-1487,06-04-2025,C008,Neha Joshi,  Chennai  ,P107,Webcam HD,ELECTRONICS,3,2199,1200,Credit Card
+ORD-1488,18-10-2025,C009,Arjun Nair,Kochi,P106,Bluetooth Speaker,Audio,1,1999,1050,UPI
+ORD-1489,2025/09/25,C009,Arjun Nair,  Kochi  ,P105,Noise Cancelling Headphones,Audio,4,4999,2800,UPI
+ORD-1490,2025/06/25,C009,Arjun Nair,  Kochi  ,P105,Noise Cancelling Headphones,AUDIO,5,4999,2800,UPI
+ORD-1491,2025/12/22,C005,Kabir Khan,HYDERABAD,P105,Noise Cancelling Headphones,audio,2,4999,2800,UPI
+ORD-1492,2025-02-12,C005,Kabir Khan,HYDERABAD,P101,Wireless Mouse,ELECTRONICS,3,799,450,Cash on Delivery
+ORD-1493,2025/10/30,C001,Aarav Sharma,  Mumbai  ,P102,Mechanical Keyboard,electronics,5,2499,1400,Credit Card
+ORD-1494,2025/03/16,C009,Arjun Nair,kochi,P101,Wireless Mouse,  Electronics  ,3,799,450,UPI
+ORD-1495,2025/10/23,C004,Sneha Iyer,Bengaluru,P108,Desk Mat,Accessories,2,599,220,Credit Card
+ORD-1496,2025/09/01,C008,Neha Joshi,chennai,P107,Webcam HD,  Electronics  ,4,2199,1200,Debit Card
+ORD-1497,18-08-2025,C009,Arjun Nair,Kochi,P107,Webcam HD,ELECTRONICS,1,2199,1200,Debit Card
+ORD-1498,2025-05-17,C007,Vikram Singh,  Jaipur  ,P105,Noise Cancelling Headphones,audio,3,4999,2800,Debit Card
+ORD-1499,2025/12/13,C010,Meera Das,KOLKATA,P104,Laptop Stand,Accessories,5,999,400,Debit Card
+ORD-1499,2025/12/13,C010,Meera Das,KOLKATA,P104,Laptop Stand,Accessories,5,999,400,Debit Card
+ORD-1500,2025/04/23,C002,Priya Verma,delhi,P102,Mechanical Keyboard,Electronics,4,2499,1400,Debit Card

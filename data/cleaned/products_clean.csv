@@ -1,0 +1,9 @@
+product_id,product_name,category,unit_price,unit_cost
+P101,Wireless Mouse,Electronics,799.0,450.0
+P102,Mechanical Keyboard,Electronics,2499.0,1400.0
+P103,USB-C Hub,Accessories,1299.0,650.0
+P104,Laptop Stand,Accessories,999.0,400.0
+P105,Noise Cancelling Headphones,Audio,4999.0,2800.0
+P106,Bluetooth Speaker,Audio,1999.0,1050.0
+P107,Webcam HD,Electronics,2199.0,1200.0
+P108,Desk Mat,Accessories,599.0,220.0
