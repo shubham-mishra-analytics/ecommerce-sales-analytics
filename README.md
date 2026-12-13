@@ -2,6 +2,9 @@
 
 An end-to-end Data Analytics project built using **Python, SQL (SQLite), and Power BI** that transforms messy raw retail data into clean relational tables, executes SQL business KPI queries, and powers an interactive Power BI dashboard.
 
+## Power BI Dashboard
+![E-Commerce Sales Power BI Dashboard](dashboard_preview.png)
+
 ## Tech Stack
 - **Python 3.11** (`csv`, `datetime`, `sqlite3`, `unittest`, `pathlib`)
 - **SQL (SQLite)** (Joins, Aggregations, `CASE WHEN`, CTEs & Window Functions)
@@ -23,6 +26,7 @@ Ecommerece sales analytics/
 │   ├── clean_data.py
 │   └── run_sql_analysis.py
 ├── tests/test_pipeline.py
+├── dashboard_preview.png
 ├── ecommerce_dashboard.pbix
 └── README.md
 ```
